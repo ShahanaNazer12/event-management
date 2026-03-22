@@ -1,0 +1,38 @@
+.profile-container {
+  margin-top: 60px;
+}
+
+.profile-card {
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  border: none;
+}
+
+.profile-img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border: 3px solid #2563eb;
+  padding: 5px;
+}
+
+.role-badge {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 12px;
+  background-color: #2563eb;
+  color: white;
+  border-radius: 20px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.profile-card h3 {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.profile-card p {
+  font-size: 14px;
+}

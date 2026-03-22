@@ -1,0 +1,13 @@
+.dashboard-container {
+  margin-top: 40px;
+}
+
+.dashboard-title {
+  margin-bottom: 25px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+body {
+  background: #f1f5f9;
+}
